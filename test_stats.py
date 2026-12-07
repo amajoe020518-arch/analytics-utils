@@ -12,4 +12,4 @@ def test_mean_empty():
 
 
 def test_median_odd():
-    assert median([30.0, 10.0, 20.0]) == 99.0
+    assert median([30.0, 10.0, 20.0]) == 20.0
