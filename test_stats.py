@@ -13,3 +13,12 @@ def test_mean_empty():
 
 def test_median_odd():
     assert median([30.0, 10.0, 20.0]) == 20.0
+
+
+def test_median_even():
+    assert median([10.0, 20.0, 30.0, 40.0]) == 25.0
+
+
+def test_median_empty():
+    with pytest.raises(ValueError):
+        median([])
